@@ -29,6 +29,7 @@ npm install
 ### 3. Run the development server
 ```bash
 npm run dev
+```
 
 🧠 Approach Taken
 Designed a modular and scalable frontend architecture using React / Next.js.
